@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Large / local assets (download separately; see README)
+*.weights
+*.mp4
+*.avi
+*.mov
+
+# Run outputs
+vehicle_count.csv
+*.log
